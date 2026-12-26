@@ -4,6 +4,8 @@
 
 A small desktop app that estimates a salary from years of experience.
 
+![Typing years of experience and reading the estimated salary](docs/demo.gif)
+
 ![The fitted line](docs/fit.png)
 
 ## Results
